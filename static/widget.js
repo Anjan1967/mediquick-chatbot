@@ -1,6 +1,6 @@
 (function () {
   // Change this URL to your live Render/cloud URL when deploying
-  const API_URL = "http://127.0.0.1:5000/api/chat";
+  const API_URL = "http://mediquick-chatbot-71ml.onrender.com/";
   const messages = [];
 
   const style = document.createElement("style");
