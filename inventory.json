@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Paracetamol 500mg (15 tablets)",
+    "category": "Pain & Fever",
+    "price": 4.50,
+    "in_stock": true,
+    "prescription_required": false
+  },
+  {
+    "name": "Ibuprofen 400mg (10 tablets)",
+    "category": "Pain & Fever",
+    "price": 5.00,
+    "in_stock": true,
+    "prescription_required": false
+  },
+  {
+    "name": "Cetirizine 10mg (10 tablets)",
+    "category": "Allergy",
+    "price": 6.00,
+    "in_stock": false,
+    "prescription_required": false
+  },
+  {
+    "name": "Vitamin D3 1000 IU (30 capsules)",
+    "category": "Supplements",
+    "price": 9.50,
+    "in_stock": true,
+    "prescription_required": false
+  },
+  {
+    "name": "Amoxicillin 500mg (15 capsules)",
+    "category": "Antibiotic",
+    "price": 12.00,
+    "in_stock": true,
+    "prescription_required": true
+  },
+  {
+    "name": "Oral Rehydration Salts (5 sachets)",
+    "category": "Hydration",
+    "price": 3.50,
+    "in_stock": true,
+    "prescription_required": false
+  }
+]

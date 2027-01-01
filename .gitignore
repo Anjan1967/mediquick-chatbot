@@ -1,0 +1,16 @@
+# Environment variables (NEVER commit your API key)
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local SQLite database
+pharmacy.db
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
